@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dynamic Hero Slider | Web Dev Internship</title>
+    
+    <!-- 1. Swiper.js CSS (Slider ke liye) -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+    
+    <!-- 2. Hamari apni Style file -->
+    <link rel="stylesheet" href="/style.css">
+    <link rel="stylesheet" href="/script.js">
+
+    <style>
+        /* Short CSS for Layout - Baki details style.css mein jayengi */
+        body { margin: 0; font-family: 'Arial', sans-serif; }
+        .swiper { width: 100%; height: 100vh; }
+        .swiper-slide {
+            position: relative;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background-size: cover;
+            background-position: center;
+        }
+        .slide-content {
+            text-align: center;
+            color: white;
+            background: rgba(0, 0, 0, 0.5); /* Text ke peeche halka black color taake read ho sake */
+            padding: 30px;
+            border-radius: 10px;
+            max-width: 600px;
+        }
+        .btn {
+            padding: 10px 25px;
+            background-color: #ff4757;
+            color: white;
+            border: none;
+            cursor: pointer;
+            font-size: 1.1rem;
+            transition: 0.3s;
+            margin-top: 15px;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Main Slider Container -->
+    <div class="swiper">
+        <!-- Slides Wrapper -->
+        <div class="swiper-wrapper">
+            
+            <!-- Slide 1 -->
+            <div class="swiper-slide" style="background-image: url('https://images.unsplash.com/photo-1460925895917-afdab827c52f?q=80&w=2426&auto=format&fit=crop');">
+                <div class="slide-content">
+                    <h1>Web Development Services</h1>
+                    <p>Building premium and professional websites with the latest technologies.</p>
+                    <button class="btn">View Projects</button>
+                </div>
+            </div>
+
+            <!-- Slide 2 -->
+            <div class="swiper-slide" style="background-image: url('https://images.unsplash.com/photo-1670272504073-f101537e1268?q=80&w=2340&auto=format&fit=crop');">
+                <div class="slide-content">
+                    <h1>AI & Tech Solutions</h1>
+                    <p>Innovative AI project demos and modern software architectures.</p>
+                    <button class="btn">Learn More</button>
+                </div>
+            </div>
+
+            <!-- Slide 3 -->
+            <div class="swiper-slide" style="background-image: url('https://images.unsplash.com/photo-1551434678-e076c223a692?q=80&w=2340&auto=format&fit=crop');">
+                <div class="slide-content">
+                    <h1>Full Stack Expertise</h1>
+                    <p>From frontend design to backend databases, we cover it all.</p>
+                    <button class="btn">Contact Us</button>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- Navigation Buttons (Arrows) -->
+        <div class="swiper-button-next"></div>
+        <div class="swiper-button-prev"></div>
+
+        <!-- Pagination (Dots) -->
+        <div class="swiper-pagination"></div>
+    </div>
+
+    <!-- 3. Swiper.js JavaScript Library -->
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    
+    <!-- 4. Hamari apni Script file -->
+    <script src="script.js"></script>
+</body>
+</html>

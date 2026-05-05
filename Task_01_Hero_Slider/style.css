@@ -1,0 +1,78 @@
+/* General Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Slide Content Animation */
+.slide-content h1 {
+    font-size: 3rem;
+    margin-bottom: 10px;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    /* Entry animation for text */
+    animation: fadeInUp 0.8s ease forwards;
+}
+
+.slide-content p {
+    font-size: 1.2rem;
+    margin-bottom: 20px;
+    opacity: 0.8;
+    animation: fadeInUp 1s ease forwards;
+}
+
+/* Button Styling & Hover Effects */
+.btn {
+    padding: 12px 30px;
+    background-color: #007bff; /* Professional Blue */
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-weight: bold;
+    text-transform: uppercase;
+    cursor: pointer;
+    transition: all 0.4s ease; /* Smooth transition */
+    animation: fadeInUp 1.2s ease forwards;
+}
+
+.btn:hover {
+    background-color: #0056b3;
+    transform: scale(1.1); /* Scale up effect */
+    box-shadow: 0px 10px 20px rgba(0, 0, 0, 0.3);
+}
+
+/* Swiper Customization */
+.swiper-button-next, .swiper-button-prev {
+    color: #fff !important; /* Arrows white color */
+}
+
+.swiper-pagination-bullet-active {
+    background: #007bff !important; /* Active dot color */
+}
+
+/* Keyframes for Animations */
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Responsive Design (Mobile & Tablet) */
+@media (max-width: 768px) {
+    .slide-content h1 {
+        font-size: 1.8rem;
+    }
+    .slide-content p {
+        font-size: 1rem;
+    }
+    .btn {
+        padding: 10px 20px;
+        font-size: 0.9rem;
+    }
+}
